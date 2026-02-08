@@ -55,6 +55,24 @@ tasks:
       - task: .path-test
         vars: { path: "01_widget" }
 
+  test:e2e:
+    desc: Run E2E tests with Playwright
+    dir: tests/02_e2e/playwright
+    cmds:
+      - npx playwright test
+
+  test:e2e:headed:
+    desc: Run E2E tests with Playwright in headed mode
+    dir: tests/02_e2e/playwright
+    cmds:
+      - npx playwright test --headed
+
+  test:e2e:report:
+    desc: Show E2E test report
+    dir: tests/02_e2e/playwright
+    cmds:
+      - npx playwright show-report
+
   test:e2e:web:
     preconditions:
       - npx @puppeteer/browsers install chromedriver@stable

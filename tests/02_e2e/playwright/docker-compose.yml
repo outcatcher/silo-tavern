@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  playwright:
+    build: .
+    volumes:
+      - .:/app
+      - /tmp:/tmp
+    environment:
+      - HOME=/tmp
+    ipc: host
+    privileged: true
