@@ -67,12 +67,6 @@ tasks:
     cmds:
       - npx playwright test --headed
 
-  test:e2e:report:
-    desc: Show E2E test report
-    dir: tests/02_e2e/playwright
-    cmds:
-      - npx playwright show-report
-
   test:e2e:web:
     preconditions:
       - npx @puppeteer/browsers install chromedriver@stable
