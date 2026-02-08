@@ -52,3 +52,9 @@ chromedriver/
 # OpenAPI documentation
 openapi.yaml
 #silly-tavern-openapi.yaml
+
+# Playwright
+tests/02_e2e/playwright/playwright-report/
+tests/02_e2e/playwright/test-results/
+tests/02_e2e/playwright/.vscode-playwright/
+tests/02_e2e/playwright/node_modules/
