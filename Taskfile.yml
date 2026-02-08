@@ -57,10 +57,10 @@ tasks:
 
   test:e2e:
     desc: Run E2E tests against the SiloTavern web app
-    dir: tests/02_e2e/playwright
+    dir: test/02_e2e/playwright
     cmds:
       - npx playwright test
-      - "[ -f playwright-report/index.html ] && echo \"E2E test report available at: file://{{.USER_WORKING_DIR}}/tests/02_e2e/playwright/playwright-report/index.html\" || echo \"No E2E test report found.\""
+      - "[ -f playwright-report/index.html ] && echo \"E2E test report available at: file://{{.USER_WORKING_DIR}}/test/02_e2e/playwright/playwright-report/index.html\" || echo \"No E2E test report found.\""
 
   test:all:
     desc: Run all tests
