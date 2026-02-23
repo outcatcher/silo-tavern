@@ -35,7 +35,7 @@ dependencies:
   cupertino_icons: ^1.0.8
   shared_preferences: ^2.5.4
   flutter_secure_storage: ^10.0.0
-  uuid: ^4.5.2
+  uuid: ^4.5.3
   mutex: ^3.1.0
   go_router: ^17.0.1
   dio: ^5.9.0
